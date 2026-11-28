@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/AloofPath1558/TapShare/refs/heads/main/docs/assets/logo.svg" alt="TapShare" width="120">
+
 # TapShare
 
 Send files between devices without accounts or uploads. There are two ways to pair:
